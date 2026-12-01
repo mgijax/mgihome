@@ -22,6 +22,53 @@ Some cookies are used for Analytics, in which the IP address of your browser and
 The Information is not used to identify individuals or organizations and is not shared with third parties. You may choose to opt out of the Analytics cookies. An opt out selection is retained for 6 months. The default for Analytics cookies is opt in.
  </td></tr>
 <tr><th>&nbsp;</th></tr>
+<tr><th><span id="genomecompass" style="font-weight: bold; font-size: 1.5em;">MGI GenomeCompass App Privacy Notice</span><th></tr>
+<tr><td>
+<p>MGI GenomeCompass is the Mouse Genome Informatics (MGI) app for iPhone and
+Android. You can search for and save mouse genes, Mammalian Phenotype Ontology terms, and/or Disease Ontology terms as favorites,
+and the GenomeCompass app alerts you to any changes in information for them following each weekly MGI data release. </p>
+
+<p><b>No accounts, ads or tracking.</b> The app has no accounts or sign-in, no
+advertising, and no analytics or tracking, and it sets no cookies. It does not
+ask for your name, and it does not sell or share personal data.</p>
+
+<p><b>The entities you select as favorites stay on your device.</b> Your favorites and update cards are
+stored only on your device. They are not sent to MGI or to anyone else.
+Deleting the app deletes the favorites.</p>
+
+<p><b>Notifications.</b> To tell you when a favorite changes, the app uses
+Firebase Cloud Messaging, a Google service. For each favorite, the app
+subscribes your device to an anonymous notification topic, one topic per gene,
+phenotype or disease, shared by everyone who saved it. Google keeps a
+notification identifier for the app on your device and the list of topics it
+is subscribed to, so that it can deliver notifications. This identifier is not
+linked to your name, email address or any account. MGI does not receive it.
+Removing a favorite unsubscribes your device from its topic, and you can turn
+notifications off at any time in your device's settings. See Google's
+<a href="https://firebase.google.com/support/privacy">Firebase privacy
+information</a>.</p>
+
+<p><b>Data from MGI.</b> Searches in the app are sent to the MGI website, just
+like searches directly on the website. Each week the app downloads one file listing
+everything that changed in the MGI data release. Everyone gets the same file,
+which is hosted on Google Cloud Storage, and the app picks out your favorites
+on your device. As with any internet request, the servers involved (MGI's
+and Google's) see your device's IP address and may record it in their usage
+logs.</p>
+
+<p><b>Links.</b> Links in the app open pages at MGI and PubMed. Those pages are
+covered by their own sites' privacy notices.</p>
+
+<p><b>Feedback.</b> If you use Send Feedback in the app, your message, the reply
+email address if you give one, and the app version and device model (for
+example, "iPhone 15, iOS 26") are sent to MGI User Support through a form
+service. They are used only to answer you and to improve the app.</p>
+
+<p><b>Questions.</b> Contact MGI User Support at
+<a href="mailto:mgi-help@jax.org">mgi-help@jax.org</a>.</p>
+
+</td></tr>
+<tr><th>&nbsp;</th></tr>
 <tr><th><span style="font-weight: bold; font-size: 1.5em;">Licensing</span><th></tr>
 <tr><td>MGI data and annotations are licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International License</a> (CC-BY). Images accessible from the website are the copyrighted work of the attributed author or publisher unless otherwise noted. 
 MGI database resources have permission to display these images, but not to redistribute them.  All images with distribution restrictions are labeled as such and you hereby agree to abide by such restrictions.
@@ -29,5 +76,6 @@ MGI database resources have permission to display these images, but not to redis
 <tr><th>&nbsp;</th></tr>
 <tr><td>Copyright &#169; 2025 The Jackson Laboratory</td></tr>
 </table>
+
 
 <!--#include file='include/templateBodyStop.html'--> 
